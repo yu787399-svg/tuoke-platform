@@ -18,6 +18,16 @@
 
 ---
 
+## 📸 界面预览
+
+<div align="center">
+  <img src="docs/screenshots/dashboard.png" alt="拓客平台主界面" width="900" />
+  <br/>
+  <sub>主界面：客户总量 / 已联系 / 今日联系 / 需跟进一屏掌握，支持按目标市场时区定时自动启停</sub>
+</div>
+
+---
+
 ## 🔥 为什么外贸人都在用它？
 
 | 痛点 | 拓客平台的解法 |
