@@ -12,9 +12,13 @@
 
 ### [⬇️ 点我立即下载最新版（免安装 · 解压即用）](https://github.com/yu787399-svg/tuoke-platform/releases/latest)
 
-<sub>约 326 MB ｜ Windows 10 / 11 64 位 ｜ 绿色便携，不写注册表 ｜ 下载后解压，双击 `拓客平台.exe` 即可</sub>
+<sub>约 338 MB ｜ Windows 10 / 11 64 位 ｜ 绿色便携，不写注册表 ｜ 下载后解压，双击 `拓客平台.exe` 即可</sub>
 
 </div>
+
+---
+
+**目录**： [界面预览](#-界面预览) ｜ [为什么用它](#-为什么外贸人都在用它) ｜ [3 步上手](#-3-步开始用3-分钟搞定) ｜ [功能一览](#-功能一览) ｜ [English](#-in-english) ｜ [运行环境](#-运行环境) ｜ [授权试用](#-授权与试用) ｜ [常见问题](#-常见问题) ｜ [相关项目](#-相关项目related-project) ｜ [联系客服](#-联系客服)
 
 ---
 
@@ -56,9 +60,26 @@
 - **AI 自动接待**：接入豆包网页版 / DeepSeek，自动识别 12 种语言并回复，支持一键人工接管
 - **图片识别 / 语音识别**：客户发图发语音也能智能应答
 - **自动跟进**：24 小时未回复客户自动唤醒
+- **客户白名单**：已下单客户一键保护，自动开发与自动跟进全部跳过，绝不打扰老客户
 - **全配置化**：目标地区、每轮取量、搜索提示词、开场话术、发送节奏、价格与产品，全部在软件里改，改完立即生效
 - **批量群发 / 客户管理 / 数据导出 / 产品管理**
 - **VIP 授权**：一卡一机，服务器实时验证，加时长即时生效
+
+---
+
+## 🌍 In English
+
+**Tuoke Platform — multi-platform B2B outreach automation + 24/7 AI reception for exporters (Windows, portable).**
+
+- **Automated prospecting** across WhatsApp, Telegram, Instagram, Facebook, TikTok and LinkedIn — search by industry keyword and target country, then send the first message automatically.
+- **AI auto-replies 24/7** in 12 languages (Doubao / DeepSeek), with one-click human takeover, image & voice message understanding.
+- **Auto follow-up** re-engages leads that went quiet after 24 hours.
+- **Customer whitelist** protects paying customers from any automated outreach.
+- **Everything configurable in-app**: target regions, batch size, search prompts, opening scripts, sending pace, pricing and product catalog.
+- **Requirements**: Windows 10/11 x64, portable (no installation), built-in browser fallback.
+- **Download**: <https://github.com/yu787399-svg/tuoke-platform/releases/latest>
+
+*Keywords: WhatsApp bulk sender, Telegram auto message, Instagram DM automation, LinkedIn outreach, B2B lead generation, export sales automation, AI chatbot for sales, customer follow-up automation, cold outreach tool,外贸拓客软件.*
 
 ---
 
@@ -108,6 +129,27 @@
 软件内支持接入豆包网页版 / DeepSeek，按界面引导登录即可。
 </details>
 
+<details>
+<summary><b>客户从哪来？能不能自动采集？</b></summary>
+
+可以。配套开源项目 <a href="https://github.com/yu787399-svg/global-lead-scraper">Global Lead Scraper</a> 可按国家 × 城市 × 关键词从 Google Maps 批量采集公司 / 电话 / 邮箱，导出 CSV 后直接导入本软件客户管理。
+</details>
+
+---
+
+## 🔍 相关项目（Related Project）
+
+配套开源工具：**全球企业线索采集器**，采集结果可直接导入本软件，形成「采集 → 触达 → 成交」闭环。
+
+<p align="center">
+  <a href="https://github.com/yu787399-svg/global-lead-scraper">
+    <img src="https://img.shields.io/badge/⭐_Global_Lead_Scraper-全球企业线索采集器-181717?style=for-the-badge&logo=github" alt="Global Lead Scraper">
+  </a>
+</p>
+
+- 仓库：<https://github.com/yu787399-svg/global-lead-scraper>
+- 支持 100+ 国家城市、多进程分片、断点续跑、CSV / Excel 输出
+
 ---
 
 ## 📩 联系客服
@@ -122,6 +164,8 @@
 ### 别再手动加客户了，把时间留给成交 💰
 
 [![立即下载](https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20%E7%AB%8B%E5%8D%B3%E4%B8%8B%E8%BD%BD%E6%9C%80%E6%96%B0%E7%89%88-ff6b35?style=for-the-badge)](https://github.com/yu787399-svg/tuoke-platform/releases/latest)
+
+<sub>如果这个项目对你有帮助，欢迎点个 ⭐ Star 支持一下</sub>
 
 <sub>请遵守各平台规则与当地法律法规，合理使用本工具</sub>
 
